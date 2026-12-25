@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 from rag import RAG
 
 app = FastAPI()
-rag = RAG(mode="hybrid", rerank=False)
+rag = RAG(mode="hybrid", rerank=True)
 
 class Query(BaseModel):
     question: str = Field(min_length=3, max_length=500)
