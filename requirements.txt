@@ -1,0 +1,8 @@
+pypdf
+sentence-transformers
+rank-bm25
+numpy
+openai
+python-dotenv
+fastapi
+uvicorn
