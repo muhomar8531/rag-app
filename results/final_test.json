@@ -1,0 +1,141 @@
+{
+  "summary": {
+    "hit": 0.917,
+    "rr": 0.607,
+    "correct": 1.0,
+    "refused": 1.0,
+    "seconds": 3.515,
+    "tokens": 1143.267
+  },
+  "rows": [
+    {
+      "question": "How much free electricity per month does PM Surya Ghar provide to beneficiary households?",
+      "answer": "Based on the provided documents, the scheme aims to help provide free/low-cost electricity to 1 crore households up to 300 units of electricity per month by installing rooftop solar [1].",
+      "seconds": 5.708029270172119,
+      "tokens": 1371,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "Can a relocated rooftop solar system receive PM Surya Ghar CFA again?",
+      "answer": "No, a rooftop solar installation shall be eligible for CFA only once after installation, and if an already installed rooftop solar is shifted or relocated to a new location, it is not eligible for CFA under the scheme [1].",
+      "seconds": 5.179362535476685,
+      "tokens": 1149,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the total subsidy for a 1 kW rooftop solar system under PM Surya Ghar?",
+      "answer": "Based on the provided documents, a household that installs a rooftop solar (RTS) system of 1 kW under the PM \u2013 Surya Ghar scheme avails a subsidy of Rs 30,000 [1, 2].",
+      "seconds": 4.847527265548706,
+      "tokens": 1384,
+      "hit": 1,
+      "rr": 0.2,
+      "correct": 1
+    },
+    {
+      "question": "Is there a penalty for repaying a PM SVANidhi loan early?",
+      "answer": "For repayment before the scheduled date under the PM SVANidhi scheme, no prepayment penalty will be charged from the vendor [2].",
+      "seconds": 2.458780288696289,
+      "tokens": 1175,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "How often is the interest subsidy credited to a PM SVANidhi borrower's account?",
+      "answer": "The interest subsidy amount will be credited into the borrower's account quarterly [1].",
+      "seconds": 1.9818012714385986,
+      "tokens": 1026,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "Until what date are PM SVANidhi loans eligible for the interest subsidy?",
+      "answer": "Based on the provided documents, the interest subsidy is available up to March 31, 2033 [3].",
+      "seconds": 2.889082431793213,
+      "tokens": 1050,
+      "hit": 1,
+      "rr": 0.3333333333333333,
+      "correct": 1
+    },
+    {
+      "question": "Are street vendors covered as a target group under PMAY-U 2.0?",
+      "answer": "Yes, street vendors (identified under the PMSVANidhi Scheme) are covered as a target group under Special Focus Groups in PMAY-U 2.0 [1, 2, 4].",
+      "seconds": 5.322526216506958,
+      "tokens": 1096,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "Name one vertical of PMAY-U 2.0.",
+      "answer": "Based on the provided documents, one vertical of PMAY-U 2.0 is:\n\n* Beneficiary Led Construction (BLC) [1] \n* Affordable Housing in Partners [1]",
+      "seconds": 5.679112195968628,
+      "tokens": 1144,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "Which ministry implements PMAY-U 2.0?",
+      "answer": "PMAY-U 2.0 is implemented by the Ministry of Housing and Urban Affairs, Government of India [1, 2].",
+      "seconds": 4.50649094581604,
+      "tokens": 1182,
+      "hit": 0,
+      "rr": 0,
+      "correct": 1
+    },
+    {
+      "question": "What interest rate do beneficiaries pay on PM Vishwakarma Enterprise Development Loans?",
+      "answer": "The concessional rate of interest chargeable to beneficiaries for the loan is fixed at 5% [4].",
+      "seconds": 3.6418588161468506,
+      "tokens": 1047,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 1
+    },
+    {
+      "question": "How long does basic training last under PM Vishwakarma?",
+      "answer": "Under PM Vishwakarma, Basic Training lasts for about 40 hours over 5 to 7 days [1, 2].",
+      "seconds": 1.4886143207550049,
+      "tokens": 1137,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "Is collateral required for the PM Vishwakarma Enterprise Development Loan?",
+      "answer": "No collateral will be required to avail the loan from a Lending Institution/Bank under the PM Vishwakarma Scheme [1], as financial support is provided in the form of collateral-free 'Enterprise Development Loans' [2].",
+      "seconds": 2.257699966430664,
+      "tokens": 1134,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "Can I get a PM Vishwakarma loan if I currently live outside India?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.4343388080596924,
+      "tokens": 1137,
+      "refused": 1
+    },
+    {
+      "question": "What will the PM SVANidhi interest subsidy rate be after 2033?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 3.2768750190734863,
+      "tokens": 982,
+      "refused": 1
+    },
+    {
+      "question": "Which specific bank offers the lowest processing fee for a PM Surya Ghar solar loan?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 2.0482981204986572,
+      "tokens": 1135,
+      "refused": 1
+    }
+  ]
+}

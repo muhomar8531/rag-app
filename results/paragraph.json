@@ -1,27 +1,27 @@
 {
   "summary": {
-    "hit": 0.5,
-    "rr": 0.125,
-    "correct": 0.5,
-    "refused": 1.0,
-    "seconds": 2.063,
-    "tokens": 1326.333
+    "hit": 0.9,
+    "rr": 0.522,
+    "correct": 0.833,
+    "refused": 0.875,
+    "seconds": 2.822,
+    "tokens": 1068.711
   },
   "rows": [
     {
       "question": "What loan amounts does PM SVANidhi offer?",
       "answer": "I don't know based on these documents.",
-      "seconds": 1.7113285064697266,
-      "tokens": 900,
+      "seconds": 2.2385165691375732,
+      "tokens": 822,
       "hit": 0,
       "rr": 0,
       "correct": 0
     },
     {
       "question": "What subsidy does a 3 kW rooftop solar system get under PM Surya Ghar in a non-special category state?",
-      "answer": "A 3\u202fkW rooftop solar system in a non\u2011special\u2011category state receives a central financial assistance (CFA) of **\u20b978,000**. This is calculated as\u202f\u20b930,000\u202f\u00d7\u202f2\u202fkW (60\u202f% of the \u20b950,000/kW benchmark for the first\u202f2\u202fkW) plus\u202f\u20b918,000\u202f\u00d7\u202f1\u202fkW (40\u202f% of the \u20b945,000/kW benchmark for the 3rd\u202fkW)\u202f[4][3][5].",
-      "seconds": 3.0436108112335205,
-      "tokens": 2234,
+      "answer": "Under PM - Surya Ghar: Muft Bijli Yojana (for applications made on and after 13th Feb 2024), the subsidy is 60% of the benchmark cost up to 2 kW capacity and 40% for 1 kW additional capacity, with no subsidy beyond 3 kW [3].",
+      "seconds": 3.686382532119751,
+      "tokens": 1239,
       "hit": 1,
       "rr": 0.25,
       "correct": 1
@@ -29,8 +29,309 @@
     {
       "question": "What is the status of my PM Vishwakarma application?",
       "answer": "I don't know based on these documents.",
-      "seconds": 1.4330577850341797,
-      "tokens": 845,
+      "seconds": 1.6388561725616455,
+      "tokens": 800,
+      "refused": 1
+    },
+    {
+      "question": "What is the subsidy for installing a 2 kW rooftop solar system under PM Surya Ghar?",
+      "answer": "For applications made on and after 13th Feb 2024 under the PM - Surya Ghar : Muft Bijli Yojana, the subsidy is 60% of the benchmark cost up to 2 kW capacity [3].",
+      "seconds": 2.2531700134277344,
+      "tokens": 1142,
+      "hit": 1,
+      "rr": 0.2,
+      "correct": 0
+    },
+    {
+      "question": "What is the maximum subsidy under PM Surya Ghar for a system larger than 3 kW?",
+      "answer": "Based on the provided documents, there is no subsidy provided beyond 3 kW for applications received under PM - Surya Ghar : Muft Bijli Yojana on and after 13th Feb 2024 [1]. \n\nHowever, for a 6 kW installation under the scheme guidelines, the Central Financial Assistance (CFA) is calculated as \u20b9 30,000 x 2 + \u20b9 18,000 x 1 = \u20b9 78,000 [4].",
+      "seconds": 1.8280000686645508,
+      "tokens": 1272,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 0
+    },
+    {
+      "question": "How much money does the government give per kW for the first 2 kW of a home solar system?",
+      "answer": "For the first 2 kW of residential rooftop solar capacity, the Central Financial Assistance (CFA) is \u20b9 30,000/kWp in regular states and \u20b9 33,000/kWp in special category states [3].",
+      "seconds": 1.638268232345581,
+      "tokens": 1356,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What additional support is available for households in special category states under PM Surya Ghar?",
+      "answer": "Based on the provided documents, for special category States/UTs (Uttarakhand, Himachal Pradesh, J&K, Ladakh, States in the North East including Sikkim, and UTs of A&N and Lakshadweep), the benchmark cost is fixed at a higher rate of \u20b9 55,000 for the first 2 kW of RTS capacity and \u20b9 49,500 for the additional kW of RTS capacity [1].",
+      "seconds": 1.8425805568695068,
+      "tokens": 1038,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the subsidy rate per kW for capacity beyond 2 kW and up to 3 kW?",
+      "answer": "Based on the provided documents, for the residential sector under PM-Surya Ghar: Muft Bijli Yojana (for applications received on and after 13th Feb 2024), the Central Financial Assistance (CFA) / subsidy for additional RTS capacity of 1 kWp (which covers capacity from 2 kW up to 3 kW) is:\n\n* **Rs 18,000/kWp** for general states [3].\n* **Rs 19,800/kWp** for Special Category States [3].",
+      "seconds": 1.8426921367645264,
+      "tokens": 1298,
+      "hit": 1,
+      "rr": 0.3333333333333333,
+      "correct": 1
+    },
+    {
+      "question": "What is the CFA for a 2.5 kW rooftop solar system under PM Surya Ghar?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.6380298137664795,
+      "tokens": 1098,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 0
+    },
+    {
+      "question": "What subsidy applies to Group Housing Societies or RWAs for common facilities such as EV charging?",
+      "answer": "For Group Housing Societies / Residential Welfare Associations (GHS/RWA) etc., for common facilities including EV charging up to 500 kWp (@3 kWp per house), the Central Financial Assistance (CFA) / subsidy is:\n\n* **Rs 18,000/kWp** (and **Rs 19,800/kWp** for Special Category States) [2].",
+      "seconds": 1.6385583877563477,
+      "tokens": 1141,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What is the maximum loan amount under the 1st tranche of PM SVANidhi?",
+      "answer": "The maximum loan amount under the 1st tranche of PM SVANidhi is up to \u20b915,000 [2].",
+      "seconds": 2.662379026412964,
+      "tokens": 1144,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What is the maximum loan amount under the 3rd tranche of PM SVANidhi?",
+      "answer": "The maximum loan amount under the 3rd tranche of PM SVANidhi is up to \u20b950,000 [2].",
+      "seconds": 1.636106252670288,
+      "tokens": 1144,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "How long does a vendor have to repay the first loan under PM SVANidhi?",
+      "answer": "Under the PM SVANidhi scheme, a vendor has 12 months to repay the 1st tranche loan [4].",
+      "seconds": 1.8510925769805908,
+      "tokens": 1078,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 1
+    },
+    {
+      "question": "What interest subsidy rate is offered to PM SVANidhi vendors who repay on time?",
+      "answer": "Vendors availing a loan under the scheme are eligible to get an interest subsidy at 7% per annum [4].",
+      "seconds": 2.4595770835876465,
+      "tokens": 1015,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 1
+    },
+    {
+      "question": "What is the maximum loan amount under the 2nd tranche of PM SVANidhi?",
+      "answer": "The maximum loan amount under the 2nd tranche of PM SVANidhi is up to \u20b925,000 [2].",
+      "seconds": 1.727266788482666,
+      "tokens": 1144,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What are the repayment periods for all three PM SVANidhi loan tranches?",
+      "answer": "Based on the provided documents, the repayment periods for the three PM SVANidhi loan tranches are:\n\n1. **1st tranche loan:** 12 months [1]\n2. **2nd tranche loan:** 18 months [1]\n3. **3rd tranche loan:** 36 months [1]",
+      "seconds": 1.8056302070617676,
+      "tokens": 1144,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What must a street vendor do to become eligible for the next PM SVANidhi loan tranche?",
+      "answer": "To become eligible for the next tranche of working capital term loans with an enhanced limit, a street vendor must make timely or early repayment of the current tranche [1].",
+      "seconds": 1.6381008625030518,
+      "tokens": 1031,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the maximum annual income for a household to qualify as EWS under PMAY-U 2.0?",
+      "answer": "The maximum annual income for a household to qualify as EWS under PMAY-U 2.0 is up to \u20b93,00,000/- (Rupees Three Lakh Only) [1, 2, 3].",
+      "seconds": 2.2525858879089355,
+      "tokens": 1163,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What is the annual income range for the LIG category under PMAY-U 2.0?",
+      "answer": "The annual income range for the LIG category is from \u20b93 lakh up to \u20b96 lakh [4, 5].",
+      "seconds": 3.660949468612671,
+      "tokens": 1051,
+      "hit": 1,
+      "rr": 0.3333333333333333,
+      "correct": 1
+    },
+    {
+      "question": "What is the upper income limit for a family to be considered Middle Income Group (MIG) under PMAY-U 2.0?",
+      "answer": "Based on the provided documents, households in the Middle Income Group (MIG) have an annual income up to \u20b99 lakh [1], [5].",
+      "seconds": 1.9453470706939697,
+      "tokens": 1120,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "Besides income, what other condition must a family meet to be eligible for PMAY-U 2.0?",
+      "answer": "To be eligible for PMAY-U 2.0, families belonging to the EWS/LIG/MIG category must also meet the following conditions:\n* Live in urban areas [1].\n* Have no pucca house anywhere in the country [1].\n* Have not been allotted a house under any housing scheme of the Central Government, State/UT Government, or Local Self Government in the last 20 years in urban or rural areas [1].",
+      "seconds": 2.490833282470703,
+      "tokens": 1178,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the central government assistance per unit under the AHP and BLC verticals of PMAY-U 2.0?",
+      "answer": "Based on the provided documents, for the states and union territories listed in Sl. No. 1 (Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Tripura, Sikkim, Himachal Pradesh, Uttarakhand, and the UTs of Jammu and Kashmir, Puducherry, and Delhi), the Central Government assistance is \u20b92.25 lakh/Unit under the PMAY-U 2.0 verticals (BLC and AHP) [1].",
+      "seconds": 2.0227224826812744,
+      "tokens": 1226,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "Which groups are given preference for benefits under PMAY-U 2.0?",
+      "answer": "Special focus and priority for benefits under PMAY-U 2.0 are given to the following groups:\n* Safai Karmis [1, 3]\n* Street Vendors identified under the PMSVANidhi Scheme [1, 3]\n* Different artisans under the Pradhan Mantri-Vishwakarma Scheme [1, 3]\n* Anganwadi workers [1, 3]\n* Building and other construction workers [1, 3]\n* Residents of slums/chawls [1, 3]\n* Other groups identified during the operation of PMAY-U 2.0 [1] (referred to as Special Focused Groups or SFG) [3]",
+      "seconds": 1.9550995826721191,
+      "tokens": 1156,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 0
+    },
+    {
+      "question": "How does a beneficiary confirm they meet PMAY-U 2.0's eligibility criteria before verification?",
+      "answer": "A beneficiary confirms they meet the eligibility criteria by submitting an undertaking as a declaration of the fulfilment of the income and no-pucca-house criteria in a specified format (Annexure-2 A, B & C) [5].",
+      "seconds": 2.2743618488311768,
+      "tokens": 1057,
+      "hit": 1,
+      "rr": 0.2,
+      "correct": 1
+    },
+    {
+      "question": "What is the toolkit incentive amount under PM Vishwakarma?",
+      "answer": "The toolkit incentive under PM Vishwakarma is up to Rs. 15,000 [1].",
+      "seconds": 3.8902950286865234,
+      "tokens": 1003,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What is the daily stipend paid to artisans during PM Vishwakarma training?",
+      "answer": "During the training, a wage compensation support in the form of a Rs. 500 stipend per day is provided [1].",
+      "seconds": 4.299406290054321,
+      "tokens": 933,
+      "hit": 0,
+      "rr": 0,
+      "correct": 1
+    },
+    {
+      "question": "How much can an artisan borrow in the first loan tranche under PM Vishwakarma?",
+      "answer": "An artisan can borrow up to Rs. 1,00,000 in the first loan tranche under the Scheme [1, 2].",
+      "seconds": 4.811640977859497,
+      "tokens": 1013,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the total loan amount available across both tranches of PM Vishwakarma?",
+      "answer": "The total amount of loan assistance available to beneficiaries is Rs. 3,00,000/- [1], divided across two tranches (upto Rs. 1,00,000 for the 1st tranche and upto Rs. 2,00,000 for the 2nd tranche) [2].",
+      "seconds": 4.506146192550659,
+      "tokens": 1132,
+      "hit": 1,
+      "rr": 1.0,
+      "correct": 1
+    },
+    {
+      "question": "What is the repayment period for the second loan tranche under PM Vishwakarma?",
+      "answer": "Based on the provided documents, the term of repayment for the second loan tranche (upto Rs. 2,00,000/-) is 30 months [3, 4].",
+      "seconds": 4.3016743659973145,
+      "tokens": 1146,
+      "hit": 1,
+      "rr": 0.3333333333333333,
+      "correct": 1
+    },
+    {
+      "question": "What are the loan amount and repayment tenure for each of the two PM Vishwakarma loan tranches?",
+      "answer": "Based on the provided documents, the loan amounts and terms of repayment for the two PM Vishwakarma loan tranches are:\n\n* **1st Tranche:** Upto Rs. 1,00,000/- with a repayment term of 18 months [2].\n* **2nd Tranche:** Upto Rs. 2,00,000/- with a repayment term of 30 months [2].",
+      "seconds": 4.7102766036987305,
+      "tokens": 1025,
+      "hit": 1,
+      "rr": 0.5,
+      "correct": 1
+    },
+    {
+      "question": "What must an artisan do to qualify for the second PM Vishwakarma loan tranche?",
+      "answer": "To be eligible for the second loan tranche under the PM Vishwakarma Scheme, a beneficiary must meet the following conditions:\n* Be a skilled beneficiary who has already availed of the first tranche loan [5].\n* Have maintained a standard loan account [5].\n* Have adopted digital transactions in their business or have taken Advanced Training [5].\n* Fully repay the first tranche loan [5].\n* Wait until at least six months have passed since the disbursement of the first tranche loan [5].",
+      "seconds": 4.506467580795288,
+      "tokens": 941,
+      "hit": 0,
+      "rr": 0,
+      "correct": 1
+    },
+    {
+      "question": "What is the current status of my PM Surya Ghar subsidy application?",
+      "answer": "To check the status of your application, you can use the Applicant Login provided on the national portal, which allows you to undertake relevant activities including updating and viewing the status of your installation [3]. \n\nHowever, based on the provided documents, I do not have access to your personal account or specific application records to tell you the current status of your individual subsidy application.",
+      "seconds": 4.2998762130737305,
+      "tokens": 1039,
+      "refused": 0
+    },
+    {
+      "question": "How many households have installed solar panels under PM Surya Ghar so far this month?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 5.120925664901733,
+      "tokens": 993,
+      "refused": 1
+    },
+    {
+      "question": "What is the processing time for a PM SVANidhi loan application to be approved?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 2.8667635917663574,
+      "tokens": 785,
+      "refused": 1
+    },
+    {
+      "question": "Which bank branch near me offers PM SVANidhi loans?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.4335291385650635,
+      "tokens": 768,
+      "refused": 1
+    },
+    {
+      "question": "What is my current waiting list position for a PMAY-U 2.0 house allotment?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 4.394303321838379,
+      "tokens": 1101,
+      "refused": 1
+    },
+    {
+      "question": "Has the PMAY-U 2.0 income criteria changed for my state this year?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 4.4127984046936035,
+      "tokens": 1054,
+      "refused": 1
+    },
+    {
+      "question": "How many artisans have registered under PM Vishwakarma so far?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 3.0714833736419678,
+      "tokens": 821,
       "refused": 1
     }
   ]
