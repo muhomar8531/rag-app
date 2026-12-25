@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Assistant</title>
+<body style="font-family:sans-serif;max-width:700px;margin:auto;padding:16px">
+<h1>Document Assistant</h1>
+<input id="q" style="width:75%;padding:8px" placeholder="Ask a question">
+<button id="b" style="padding:8px">Ask</button>
+<p id="a" style="white-space:pre-wrap"></p>
+<ol id="s"></ol>
+<script>
+const [q, b, a, s] = ["q", "b", "a", "s"].map(id => document.getElementById(id));
+b.onclick = async () => {
+  b.disabled = true; a.textContent = "Thinking…"; s.replaceChildren();
+  try {
+    const r = await fetch("/ask", {method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({question: q.value})});
+    if (!r.ok) throw new Error();
+    const data = await r.json();
+    a.textContent = data.answer;
+    for (const h of data.sources) {
+      const li = document.createElement("li");
+      li.textContent = `${h.source}, page ${h.page}`;
+      s.append(li);
+    }
+  } catch {
+    a.textContent = "Something went wrong. Try a longer question or retry.";
+  }
+  b.disabled = false;
+};
+</script>
+</body>
