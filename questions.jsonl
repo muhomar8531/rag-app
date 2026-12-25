@@ -1,0 +1,3 @@
+{"question": "What loan amounts does PM SVANidhi offer?", "answer": "Up to Rs 15,000, Rs 25,000 and Rs 50,000 in three tranches", "source": "pm_svanidhi.pdf", "page": 4, "answerable": true, "split": "dev"}
+{"question": "What subsidy does a 3 kW rooftop solar system get under PM Surya Ghar in a non-special category state?", "answer": "Rs 78,000", "source": "pm_surya_ghar.pdf", "page": 6, "answerable": true, "split": "dev"}
+{"question": "What is the status of my PM Vishwakarma application?", "answer": "", "source": "", "page": 0, "answerable": false, "split": "dev"}

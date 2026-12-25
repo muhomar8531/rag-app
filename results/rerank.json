@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "hit": 0.5,
+    "rr": 0.1,
+    "correct": 0.5,
+    "refused": 1.0,
+    "seconds": 2.797,
+    "tokens": 1508.0
+  },
+  "rows": [
+    {
+      "question": "What loan amounts does PM SVANidhi offer?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 3.3775253295898438,
+      "tokens": 1165,
+      "hit": 0,
+      "rr": 0,
+      "correct": 0
+    },
+    {
+      "question": "What subsidy does a 3 kW rooftop solar system get under PM Surya Ghar in a non-special category state?",
+      "answer": "A 3\u202fkW system in a non\u2011special\u2011category state receives a subsidy equal to 60\u202f% of the benchmark cost for the first 2\u202fkW and 40\u202f% for the remaining 1\u202fkW.  \nWith a benchmark of \u20b950\u202f000/kW for the first 2\u202fkW and \u20b945\u202f000/kW for the additional kW, the subsidy is:  \n\n- 60\u202f% of (2\u202fkW\u202f\u00d7\u202f\u20b950\u202f000) = \u20b960\u202f000  \n- 40\u202f% of (1\u202fkW\u202f\u00d7\u202f\u20b945\u202f000) = \u20b918\u202f000  \n\nTotal subsidy = \u20b978\u202f000.  \n\n[3] [5]",
+      "seconds": 3.277808666229248,
+      "tokens": 2204,
+      "hit": 1,
+      "rr": 0.2,
+      "correct": 1
+    },
+    {
+      "question": "What is the status of my PM Vishwakarma application?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.736729383468628,
+      "tokens": 1155,
+      "refused": 1
+    }
+  ]
+}

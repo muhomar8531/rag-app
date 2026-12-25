@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "hit": 1.0,
+    "rr": 0.292,
+    "correct": 1.0,
+    "refused": 1.0,
+    "seconds": 1.038,
+    "tokens": 1458.333
+  },
+  "rows": [
+    {
+      "question": "What loan amounts does PM SVANidhi offer?",
+      "answer": "PM\u202fSVANidhi provides working\u2011capital term loans in three tranches:  \n\n- **First tranche:** up to\u202f\u20b915\u202f000  \n- **Second tranche:** up to\u202f\u20b925\u202f000  \n- **Third tranche:** up to\u202f\u20b950\u202f000[4]",
+      "seconds": 1.0637538433074951,
+      "tokens": 1607,
+      "hit": 1,
+      "rr": 0.25,
+      "correct": 1
+    },
+    {
+      "question": "What subsidy does a 3 kW rooftop solar system get under PM Surya Ghar in a non-special category state?",
+      "answer": "A 3\u202fkW rooftop solar system in a non\u2011special\u2011category state receives a total Central Financial Assistance of \u20b978,000\u202f(\u20b930,000\u202fper\u202fkW for the first 2\u202fkW plus \u20b918,000\u202fper\u202fkW for the next 1\u202fkW)[3].",
+      "seconds": 1.0267601013183594,
+      "tokens": 1763,
+      "hit": 1,
+      "rr": 0.3333333333333333,
+      "correct": 1
+    },
+    {
+      "question": "What is the status of my PM Vishwakarma application?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.0241854190826416,
+      "tokens": 1005,
+      "refused": 1
+    }
+  ]
+}

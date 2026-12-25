@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "hit": 0.0,
+    "rr": 0.0,
+    "correct": 0.0,
+    "refused": 1.0,
+    "seconds": 1.138,
+    "tokens": 1528.667
+  },
+  "rows": [
+    {
+      "question": "What loan amounts does PM SVANidhi offer?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 1.1797850131988525,
+      "tokens": 1439,
+      "hit": 0,
+      "rr": 0,
+      "correct": 0
+    },
+    {
+      "question": "What subsidy does a 3 kW rooftop solar system get under PM Surya Ghar in a non-special category state?",
+      "answer": "A 3\u202fkW rooftop system receives a subsidy of \u20b918,000 per kW (\u20b954,000 in total) under PM\u2011Surya\u202fGhar[1].",
+      "seconds": 1.4331262111663818,
+      "tokens": 1901,
+      "hit": 0,
+      "rr": 0,
+      "correct": 0
+    },
+    {
+      "question": "What is the status of my PM Vishwakarma application?",
+      "answer": "I don't know based on these documents.",
+      "seconds": 0.8024594783782959,
+      "tokens": 1246,
+      "refused": 1
+    }
+  ]
+}
